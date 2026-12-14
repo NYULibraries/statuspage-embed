@@ -13,12 +13,12 @@
     "test:unit": "cd test/unit/ && npm run test",
     "test:unit:watch": "cd test/unit/ && npm run test:watch"
   },
+  "@eslint/compat": "2.0.2",
   "devDependencies": {
-    "@eslint/compat": "2.0.2",
     "@eslint/js": "10.0.1",
     "@stylistic/eslint-plugin": "5.7.1",
     "eslint": "10.0.0",
     "globals": "17.3.0",
-    "vite": "8.0.0"
+    "vite": "8.1.7"
   }
 }
